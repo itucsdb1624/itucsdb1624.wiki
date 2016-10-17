@@ -1,5 +1,5 @@
 ###Ara aşama 2
-![Timeline genel görünüm](https://drive.google.com/open?id=0B2aZonEkbdZbWG9DbVpmQkdhcXM)
+![Timeline genel görünüm](https://github.com/onushalil/hello-world/blob/master/1.PNG?raw=true)
 ![1900'ler](https://drive.google.com/open?id=0B2aZonEkbdZbVWdReUJyT25wdGM)
 ![1910'lar](https://drive.google.com/open?id=0B2aZonEkbdZbYi1EUzljR3pfTjQ)
 ![1920'ler mesaj önplanda](https://drive.google.com/open?id=0B2aZonEkbdZbQmdXMjY3VEF2OUk)
