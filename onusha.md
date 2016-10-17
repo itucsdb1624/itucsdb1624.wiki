@@ -8,3 +8,4 @@
 ![timeline da hangi seneyi gösterdiği çubukla gösteriliyor](https://drive.google.com/open?id=0B2aZonEkbdZbSi1pLWc3NXVEZ1U)
 ![](https://drive.google.com/open?id=0B2aZonEkbdZbSVhXLU9rLVo5N3M)
 ![Sayfa şablonundaki timeline butonu](https://drive.google.com/open?id=0B2aZonEkbdZbcVFZNHpxLWlnVTg)
+![](H:\masaüstü\2016-2017 Fall\Veri Tabanı Yönetim Sistemleri\2)
