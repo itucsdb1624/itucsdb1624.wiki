@@ -2,3 +2,14 @@
 
 ![Sign In Page](http://i.hizliresim.com/yVr0NL.png)
 ![User Profile Page](http://i.hizliresim.com/6mLJrP.png)
+
+
+**Ara Aşama 4**
+
+Kullanıcıların kendi ekledikleri lokasyonlar kullanıcı sayfasında bir tabloda gösterildi
+![user map tablosu](http://i.hizliresim.com/aXOWng.png)
+
+kullanıcı yeni lokasyon bilgileri girerek add locations butonuna bastığında yeni lokasyon bilgileri tabloya eklenmiş olur
+![Yeni bir yer adlı lokasyon bilgileri girilerek add location butonuna basılır](http://i.hizliresim.com/2jXA4N.png)
+![Yeni bir yer adlı lokasyon eklendi](http://i.hizliresim.com/LQVr8a.png)
+
