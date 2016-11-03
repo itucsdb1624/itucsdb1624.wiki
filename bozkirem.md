@@ -10,6 +10,10 @@ Kullanıcıların kendi ekledikleri lokasyonlar kullanıcı sayfasında bir tabl
 ![user map tablosu](http://i.hizliresim.com/aXOWng.png)
 
 kullanıcı yeni lokasyon bilgileri girerek add locations butonuna bastığında yeni lokasyon bilgileri tabloya eklenmiş olur
-![Yeni bir yer adlı lokasyon bilgileri girilerek add location butonuna basılır](http://i.hizliresim.com/2jXA4N.png)
-![Yeni bir yer adlı lokasyon eklendi](http://i.hizliresim.com/LQVr8a.png)
+
+![Yeni bir yer adlı lokasyon bilgileri girilerek add location butonuna basılır]
+(http://i.hizliresim.com/2jXA4N.png)
+
+![Yeni bir yer adlı lokasyon eklendi]
+(http://i.hizliresim.com/LQVr8a.png)
 
