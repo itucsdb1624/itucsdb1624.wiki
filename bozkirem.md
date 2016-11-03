@@ -19,3 +19,5 @@ Yeni bir yer adlı lokasyon eklenmiş olur
 ![]
 (http://i.hizliresim.com/LQVr8a.png)
 
+Tablonun Pgadminden görüntüsü
+![](http://i.hizliresim.com/qEoLk3.png)
