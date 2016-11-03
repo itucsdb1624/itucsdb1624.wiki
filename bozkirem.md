@@ -6,7 +6,7 @@
 
 **Ara Aşama 4**
 
-Kullanıcıların kendi ekledikleri lokasyonlar kullanıcı sayfasında bir tabloda gösterildi
+Kullanıcıların kendi ekledikleri lokasyonlar kullanıcı sayfasında bir tabloda gösterildi. 
 ![user map tablosu](http://i.hizliresim.com/aXOWng.png)
 
 kullanıcı yeni lokasyon bilgileri girerek add locations butonuna bastığında yeni lokasyon bilgileri tabloya eklenmiş olur
@@ -18,6 +18,8 @@ Yeni bir yer adlı lokasyon bilgileri girilerek add location butonuna basılır
 Yeni bir yer adlı lokasyon eklenmiş olur
 ![]
 (http://i.hizliresim.com/LQVr8a.png)
+Her kullanıcının userMap tablosundan sadece kendi eklediği lokasyonları "select * from userMap where userId = username" komutuyla çekildi.
+
 
 Tablonun Pgadminden görüntüsü
 ![](http://i.hizliresim.com/qEoLk3.png)
