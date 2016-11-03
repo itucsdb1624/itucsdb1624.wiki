@@ -8,4 +8,15 @@ Register sayfası (yeni kullanıcı bilgierinin alındığı sayfa)
 ![](http://i.hizliresim.com/XdQQD0.png)
 
 kullanıcıların username ve password ile giriş yaptığı sayfa
-(http://i.hizliresim.com/lEaaLB.png)
+![](http://i.hizliresim.com/lEaaLB.png)
+
+submit butonuna basılınca yönlendirilen userpage'de veritabanında bulunan kullanıcı bilgileri gösterilmektedir. Eğer eklenmemişse unknown olarak gösterilmektedir.
+![](http://i.hizliresim.com/3AbbDr.png)
+
+Admin sayfasındaki kullanıcı bilgilerinin görüldüğü tablo
+![](http://i.hizliresim.com/oEDD9q.png)
+
+
+
+
+
