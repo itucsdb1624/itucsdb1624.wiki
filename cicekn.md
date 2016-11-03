@@ -1,3 +1,24 @@
+**ARA AŞAMA 4**
+
+*Yeni döküman ekleme*
+![ADD](https://github.com/cicekn/images/blob/master/2016-11-03.png)
+
+*Eklenen döküman*
+![ADDED](https://github.com/cicekn/images/blob/master/2016-11-03%20(1).png)
+
+*Döküman güncelleme*
+![UPDATE](https://github.com/cicekn/images/blob/master/2016-11-03%20(4).png)
+
+*Güncellenmiş döküman*
+![UPDATED](https://github.com/cicekn/images/blob/master/2016-11-03%20(3).png)
+
+*Döküman silme *
+![DELETE](https://github.com/cicekn/images/blob/master/2016-11-03%20(5).png)
+
+*Silinme sonrası *
+![DELETED](https://github.com/cicekn/images/blob/master/2016-11-03%20(6).png)
+
+
 **ARA AŞAMA 3**
 
 *Table for events is added*
