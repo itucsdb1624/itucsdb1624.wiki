@@ -11,9 +11,11 @@ Kullanıcıların kendi ekledikleri lokasyonlar kullanıcı sayfasında bir tabl
 
 kullanıcı yeni lokasyon bilgileri girerek add locations butonuna bastığında yeni lokasyon bilgileri tabloya eklenmiş olur
 
-![Yeni bir yer adlı lokasyon bilgileri girilerek add location butonuna basılır]
+Yeni bir yer adlı lokasyon bilgileri girilerek add location butonuna basılır
+![]
 (http://i.hizliresim.com/2jXA4N.png)
 
-![Yeni bir yer adlı lokasyon eklendi]
+Yeni bir yer adlı lokasyon eklenmiş olur
+![]
 (http://i.hizliresim.com/LQVr8a.png)
 
