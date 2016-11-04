@@ -13,7 +13,9 @@ kullanıcıların username ve password ile giriş yaptığı sayfa
 submit butonuna basılınca yönlendirilen userpage'de veritabanında bulunan kullanıcı bilgileri gösterilmektedir. Eğer eklenmemişse unknown olarak gösterilmektedir.
 ![](http://i.hizliresim.com/3AbbDr.png)
 
-Admin sayfasındaki kullanıcı bilgilerinin görüldüğü tablo
+Admin sayfasındaki kullanıcı bilgilerinin görüldüğü tablo-
+admin sayfasına erişmek için kullanıcı adı: deepMapAdmin şifre: deepMapAdmin
+login olduktan sonra /userPage'i silip /adminPage yazarak ulaşabilirsiniz
 ![](http://i.hizliresim.com/oEDD9q.png)
 
 
