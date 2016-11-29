@@ -1,5 +1,5 @@
 # Ara aşama 5
- Mesaj tablosu oluşturuldu. Kullanıcı add message butonu ile çıkan sayfaya mesajı ve göndermek istediği kişinin username'ini girerek mesajı göndermiş olur. Gönderilen mesaj gönderen ve alıcı bilgileri databse de tutulur.
+ Mesaj tablosu oluşturuldu. Kullanıcı add message butonu ile çıkan sayfaya mesajı ve göndermek istediği kişinin username'ini girerek mesajı göndermiş olur. Gönderilen mesaj gönderen ve alıcı bilgileri databse de tutulur. Username'ler foreign key olarak kullanılır.
 
 Mesaj ekleme sayfası :
 ![](http://i.hizliresim.com/r6glQP.png)
