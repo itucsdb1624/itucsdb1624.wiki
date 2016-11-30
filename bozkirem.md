@@ -1,7 +1,7 @@
 **Ara Aşama 5**
 Arkadaş sayfası eklendi. Find new friends butonuyla veritabanındaki arkadaş tablosuna ekleyenin ve eklenenin bilgileri foreign key olarak eklendi. relation.py'da database işlemleri bulunmaktadır. 
 http://i.hizliresim.com/77kvNP.jpg
-http://i.hizliresim.com/zaA4a4.jpg
+[![image](http://i.hizliresim.com/77kvNP.jpg)](http://hizliresim.com/77kvNP)
 
 
 **Ara Aşama 2**
